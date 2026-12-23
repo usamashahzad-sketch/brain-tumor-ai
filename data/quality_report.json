@@ -1,0 +1,31 @@
+{
+  "total": 7200,
+  "corrupted": 0,
+  "exact_duplicates": 187,
+  "near_duplicates": 825,
+  "class_counts": {
+    "glioma": 1800,
+    "meningioma": 1800,
+    "notumor": 1800,
+    "pituitary": 1800
+  },
+  "imbalance_ratio": 1.0,
+  "dims": {
+    "512x512": 5014,
+    "225x225": 338,
+    "630x630": 90,
+    "201x251": 57,
+    "228x221": 51,
+    "232x217": 50,
+    "236x236": 48,
+    "442x442": 48,
+    "150x198": 44,
+    "200x252": 43
+  },
+  "note": "No patient IDs available: patient-level separation cannot be guaranteed.",
+  "split_counts": {
+    "train": 4331,
+    "test": 929,
+    "val": 928
+  }
+}
