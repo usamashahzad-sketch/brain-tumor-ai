@@ -1,0 +1,7 @@
+data/raw/
+models/
+logs/
+reports/
+*.db
+__pycache__/
+.venv/
